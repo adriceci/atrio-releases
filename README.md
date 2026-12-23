@@ -1,2 +1,2 @@
-# atrio-releases
-Atrio installers and release notes
+# Zaguro APP
+Zaguro installers and release notes
